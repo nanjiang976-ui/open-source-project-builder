@@ -403,3 +403,13 @@ fi
 ## <a id="profile-skills"></a>个人技能 · Github Profile - Skills
 
 ## <a id="profile-other"></a>其他个人信息 · Github Profile - Other
+
+## Star History
+
+<a href="https://www.star-history.com/?repos=nanjiang976-ui%2Fopen-source-project-builder&amp;type=date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=nanjiang976-ui/open-source-project-builder&amp;type=date&amp;theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=nanjiang976-ui/open-source-project-builder&amp;type=date">
+    <img alt="项目开源助手的 GitHub Star 历史图" src="https://api.star-history.com/chart?repos=nanjiang976-ui/open-source-project-builder&amp;type=date">
+  </picture>
+</a>
