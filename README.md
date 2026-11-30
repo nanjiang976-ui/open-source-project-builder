@@ -403,22 +403,3 @@ fi
 ## <a id="profile-skills"></a>个人技能 · Github Profile - Skills
 
 ## <a id="profile-other"></a>其他个人信息 · Github Profile - Other
-
-## Star History
-
-<a href="https://www.star-history.com/?repos=nanjiang976-ui%2Fopen-source-project-builder&amp;type=date">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=nanjiang976-ui/open-source-project-builder&amp;type=Date&amp;theme=dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=nanjiang976-ui/open-source-project-builder&amp;type=Date">
-    <img alt="项目开源助手的 GitHub Star 历史图" src="https://api.star-history.com/svg?repos=nanjiang976-ui/open-source-project-builder&amp;type=Date">
-  </picture>
-</a>
-
-### 给自己的仓库添加 Star History 图
-
-1. **用 Skill 添加。** 安装 `open-source-project-builder` 后，在目标项目的对话里说：「用 `$open-source-project-builder` 给当前项目的 README 末尾加一张 Star History 图。」
-2. **手动添加。** 打开 Star History 官网，输入 `OWNER/REPO` 或完整的 GitHub 仓库链接，点击 **View star history**。在图表下方选择 **GitHub README.md**，点击 **Copy to GitHub README.md**。将代码粘贴到 `README.md` 末尾，预览确认图表显示后保存。 [Star History 官网](https://www.star-history.com/) · [使用教程](https://www.star-history.com/blog/how-to-use-github-star-history#how-to-add-a-repo)
-
-### 用 Chrome 扩展查看其他仓库
-
-在 Chrome 中打开目标 GitHub 仓库，点击 **Star History** 扩展。如果出现 **Add GitHub Access Token** 提示，可将输入框留空并点击 **Save**。然后点击弹窗右上角的 **Open in Website**，在 Star History 网页查看曲线。 [Chrome 扩展下载地址](https://chromewebstore.google.com/detail/star-history/iijibbcdddbhokfepbblglfgdglnccfn)
