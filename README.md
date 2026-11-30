@@ -414,11 +414,11 @@ fi
   </picture>
 </a>
 
-### 给自己的仓库添加图表
+### 给自己的仓库添加Star History图
 
-- **用 Skill 添加。** 安装 `open-source-project-builder` 后，在目标项目的对话里说：「用 `$open-source-project-builder` 给当前项目的 README 末尾加一张支持深浅色自动切换的 Star History 图。」
-- **手动添加。** 在 Star History 官网输入仓库名 `OWNER/REPO`，点击 **View star history**。在图表下方选择 **GitHub README.md**，点击 **Copy to GitHub README.md**。把代码粘贴到 `README.md` 末尾，预览深浅色效果后保存。 [Star History 官网](https://www.star-history.com/) · [使用教程](https://www.star-history.com/blog/how-to-use-github-star-history#how-to-add-a-repo)
+方法 1. **用 Skill 添加。** 安装 `open-source-project-builder` 后，在目标项目的对话里说：「用 `$open-source-project-builder` 给当前项目的 README 末尾加一张 Star History 图。」
+方法 2. **手动添加。** 在 Star History 官网输入仓库地址 `[OWNER/REPO](https://github.com/用户名/仓库名.git)`，点击 **View star history**。在图表下方选择 **GitHub README.md**，点击 **Copy to GitHub README.md**。把代码粘贴到 `README.md` 末尾后保存。 [Star History 官网](https://www.star-history.com/) · [使用教程](https://www.star-history.com/blog/how-to-use-github-star-history#how-to-add-a-repo)
 
 ### 用 Chrome 扩展查看其他仓库
 
-在 Chrome 打开目标 GitHub 仓库，点击 **Star History** 扩展，再点弹窗右上角的 **Open in Website**，即可在打开的 Star History 网页查看曲线。 [Chrome 扩展](https://chromewebstore.google.com/detail/star-history/iijibbcdddbhokfepbblglfgdglnccfn)
+在 Chrome 打开目标 GitHub 仓库，点击 **Star History** 扩展（没有配置Github Token的情况下会跳出弹窗，显示添加Token'令牌'提示，新手可不配置，直接点击**save**后，再点弹窗右上角的 **Open in Website**，即可在打开的 Star History 网页查看曲线。 [Chrome 扩展下载地址](https://chromewebstore.google.com/detail/star-history/iijibbcdddbhokfepbblglfgdglnccfn)
